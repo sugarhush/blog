@@ -1,0 +1,20 @@
+[[collection]]
+type = "card"
+title = "Attention Is All You Need"
+subtitle = "Vaswani et al."
+content = "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms."
+link = "https://arxiv.org/abs/1706.03762"
+
+[[collection]]
+type = "card"
+title = "Deep Residual Learning for Image Recognition"
+subtitle = "He et al."
+content = "We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs."
+link = "https://arxiv.org/abs/1512.03385"
+
+[[collection]]
+type = "card"
+title = "BERT: Pre-training of Deep Bidirectional Transformers"
+subtitle = "Devlin et al."
+content = "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. BERT is designed to pre-train deep bidirectional representations."
+link = "https://arxiv.org/abs/1810.04805"

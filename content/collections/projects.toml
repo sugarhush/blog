@@ -1,0 +1,20 @@
+[[collection]]
+type = "card"
+title = "Serene Theme"
+link = "https://github.com/isunjn/serene"
+content = "A minimal blog theme for Zola, well crafted. Features include dark mode, search, RSS feeds, and more."
+tags = ["zola", "theme", "rust"]
+
+[[collection]]
+type = "card"
+title = "Zola"
+link = "https://www.getzola.org"
+content = "A fast static site generator in a single binary with everything built-in. No external dependencies, no bloated node_modules."
+tags = ["static-site", "rust", "generator"]
+
+[[collection]]
+type = "card"
+title = "Tailwind CSS"
+link = "https://tailwindcss.com"
+content = "A utility-first CSS framework for rapidly building custom user interfaces. Provides low-level utility classes that let you build completely custom designs."
+tags = ["css", "frontend", "design"]

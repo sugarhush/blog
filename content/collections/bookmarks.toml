@@ -1,0 +1,29 @@
+[[collection]]
+type = "card_simple"
+title = "Write Code Every Day"
+date = "2023"
+link = "https://johnresig.com/blog/write-code-every-day/"
+
+[[collection]]
+type = "card_simple"
+title = "The Elements of UI Engineering"
+date = "2019"
+link = "https://overreacted.io/the-elements-of-ui-engineering"
+
+[[collection]]
+type = "card_simple"
+title = "Teach Yourself Programming in Ten Years"
+date = "1999"
+link = "https://norvig.com/21-days.html"
+
+[[collection]]
+type = "card_simple"
+title = "Reflections on a Decade of Coding"
+date = "2023"
+link = "https://www.scattered-thoughts.net/writing/reflections-on-a-decade-of-coding"
+
+[[collection]]
+type = "card_simple"
+title = "The Law of Leaky Abstractions"
+date = "2002"
+link = "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
